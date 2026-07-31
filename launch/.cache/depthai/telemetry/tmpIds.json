@@ -1,0 +1,13 @@
+{
+  "tmp_device_ids": [
+    {
+      "expires_at_ms": 1785392337654,
+      "mxid": "1944301001EE704800",
+      "tmp_device_id": "019fac86-b6f6-7dca-baf1-e54dff44d925"
+    }
+  ],
+  "tmp_host_id": {
+    "expires_at_ms": 1785392333858,
+    "value": "019fac86-a822-7b9d-8cda-c7bde232c543"
+  }
+}

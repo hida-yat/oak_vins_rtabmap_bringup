@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>oak_vins_rtabmap_bringup</name>
+  <version>0.0.0</version>
+  <description>Bringup launch files for OAK-D + VINS-Fusion odometry + RTAB-Map mapping/localization</description>
+  <maintainer email="mhieda.robotics@gmail.com">hidayat</maintainer>
+  <license>TODO: License declaration</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <exec_depend>depthai_ros_driver_v3</exec_depend>
+  <exec_depend>vins</exec_depend>
+  <exec_depend>imu_frame_fixer</exec_depend>
+  <exec_depend>topic_tools</exec_depend>
+  <exec_depend>rtabmap_launch</exec_depend>
+
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
