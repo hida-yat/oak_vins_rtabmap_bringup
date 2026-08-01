@@ -1,0 +1,43 @@
+/**:
+  ros__parameters:
+    pipeline_gen:
+      i_pipeline_type: DEPTH      # DEPTH creates dai_nodes::Stereo (StereoDepth) + IMU
+                                  # STEREO only creates raw cameras without StereoDepth
+
+    stereo:
+      i_publish_topic: false              # depth map not needed for VIO
+      i_left_rect_publish_topic: true     # /oak/left/image_rect
+      i_right_rect_publish_topic: true    # /oak/right/image_rect
+      i_left_rect_synced: true            # include in sync group with IMU
+      i_right_rect_synced: true
+      i_get_base_device_timestamp: true   # use device hardware timestamp for rectified images
+      i_fps: 20.0
+      i_width: 640
+      i_height: 400
+      i_depth_preset: FAST_ACCURACY
+      i_lr_check: true
+      i_subpixel: false                   # subpixel not needed if depth is disabled
+
+    left:
+      i_get_base_device_timestamp: true
+      i_fps: 20.0
+      i_width: 640
+      i_height: 400
+      i_publish_topic: false              # raw left not needed; use stereo.i_left_rect_publish_topic
+    right:
+      i_get_base_device_timestamp: true
+      i_fps: 20.0
+      i_width: 640
+      i_height: 400
+      i_publish_topic: false              # raw right not needed; use stereo.i_right_rect_publish_topic
+
+    imu:
+      i_get_base_device_timestamp: true
+      i_sync_method: COPY
+      i_acc_freq: 200
+      i_gyro_freq: 200
+      i_enable_rotation: false
+      i_enable_mag: false
+
+    driver:
+      i_enable_ir: true                   # OAK-D-Pro has IR dot projector, helps stereo in low-texture scenes

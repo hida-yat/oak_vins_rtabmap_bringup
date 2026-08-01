@@ -18,7 +18,7 @@ def generate_launch_description():
     depthai_params_file_arg = DeclareLaunchArgument(
         'depthai_params_file',
         default_value=os.path.join(
-            get_package_share_directory('depthai_ros_driver_v3'),
+            get_package_share_directory('oak_vins_rtabmap_bringup'),
             'config', 'oak_d_pro_vio.yaml'),
         description='Params file passed to depthai_ros_driver for the OAK-D Pro camera.')
 
